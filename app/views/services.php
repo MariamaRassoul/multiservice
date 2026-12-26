@@ -1,3 +1,4 @@
+<?php /** @var array $services */ ?>
 <!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -8,12 +9,10 @@
 <body>
    <h1>Voici nos Services </h1>
    <ul>
-    <li>Services bureautiques et informatiques</li>
-    <li>Services administratifs</li>
-    <li>Services destinés aux étudiants</li>
-    <li> Services de communication et de design</li>
-    <li> Services commerciaux</li>
-    <li> Services de livraison et courses </li>
+    <?php foreach($services as $service): ?>
+        <li><?= htmlspecialchars($service) ?></li>
+    <?php endforeach; ?>
+
    </ul> 
 </body>
 </html>

@@ -9,7 +9,7 @@ switch($page){
     case 'services':
         require_once __DIR__ . '/../app/controllers/ServiceController.php'; 
         $sc = new ServiceController();
-        $sc->index();
+        $sc->index(); 
         break;
     case 'clients':
         echo " Bienvenue mes clients votre satisfaction notre priorité";
