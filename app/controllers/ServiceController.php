@@ -2,11 +2,12 @@
 class ServiceController{
     
  function index(){
-     $services = ['Services bureautiques et informatiques','Services administratifs',
-     'Services destinés aux étudiants',
-     'Services de communication et de design',
-     'Services commerciaux',
-     'Services de livraison et courses'];
+     require_once __DIR__ .'/../../config/database.php';//connexion
+     require_once  __DIR__ .'/../models/Service.php';//models
+
+   $model = new Service($pdo);
+      $services= $model->getAll();
+
   require_once __DIR__ . '/../views/services.php';  
 }
 }

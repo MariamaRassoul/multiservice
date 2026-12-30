@@ -10,7 +10,12 @@
    <h1>Voici nos Services </h1>
    <ul>
     <?php foreach($services as $service): ?>
-        <li><?= htmlspecialchars($service) ?></li>
+        <li> 
+         <?= htmlspecialchars($service['nom'])  ?> -
+         <?= htmlspecialchars($service['prix']) ?> FCFA
+    
+         </li>
+
     <?php endforeach; ?>
 
    </ul> 
